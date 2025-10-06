@@ -1,0 +1,5 @@
+{
+  "name": "EduSys - School Management System",
+  "description": "A comprehensive, role-based school management system featuring a public feed, secure authentication, and dashboards for Super Admins, School Admins, Teachers, Parents, and Students. Built with a modern design language including glassmorphism and light/dark modes.",
+  "requestFramePermissions": []
+}
